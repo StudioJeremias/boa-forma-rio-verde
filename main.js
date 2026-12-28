@@ -1,6 +1,6 @@
 (()=>{
 /* WhatsApp da academia (TotalPass, wa.me). Vazio: os botões levam ao Instagram */
-const ZAP="556436132020",IG="https://www.instagram.com/boaformaacademia/";
+const ZAP="5564996765386",IG="https://www.instagram.com/boaformaacademia/";
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
 const PARADO=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
